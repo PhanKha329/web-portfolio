@@ -1,0 +1,53 @@
+{
+    "projects" : [
+        {
+            "image" : "images/yubabe.png",
+            "title": "Yubabe Bot",
+            "bodyText": "- Developer Bot Discord with TypeScript & DiscordJS\n -  EconomySystem, Giveaways, HuntingSystem.\n - 1,500,000+ Users.",
+            "links": [
+                {
+                    "text": "Not OpenSource",
+                    "href": ""
+                },
+                {
+                    "text": "TopGG",
+                    "href": "https://top.gg/bot/936872532932440065"
+                },
+                {
+                    "text": "Server Support",
+                    "href": "https://discord.gg/yubabe"
+                }
+            ],
+            "tags" : [
+                "TypeScript",
+                "Mongoose",
+                "JavaScript"
+            ]
+        },
+        {
+            "image" : "images/yumusic.png",
+            "title": "Yumusic Bot",
+            "bodyText": "- Developer Bot Discord with TypeScript & DiscordJS\n -  Streaming Music on Discord with Lavalink Client & Shoukaku.",
+            "links": [
+                {
+                    "text": "Not OpenSource",
+                    "href": ""
+                },
+                {
+                    "text": "TopGG",
+                    "href": "https://top.gg/bot/1269693868882792478"
+                },
+                {
+                    "text": "Server Support",
+                    "href": "https://discord.gg/yubabe"
+                }
+            ],
+            "tags" : [
+                "TypeScript",
+                "Mongoose",
+                "Lavalink",
+                "Shoukaku"
+            ]
+        }
+    ]
+}

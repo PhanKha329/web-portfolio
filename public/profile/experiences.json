@@ -1,0 +1,23 @@
+{
+    "experiences": [
+        {
+            "title": "Leader Developer",
+            "subtitle": "YubotDev && Maginus Network",
+            "workType": "Full-time",
+            "workDescription": [
+                "Main dev on Yubabe Bot.",
+                "Làm màu là chủ yếu, Master Copy Paste."
+            ],
+            "dateText": "06/2024 – Present"
+        },
+        {
+            "title": "Founders Yubabe",
+            "subtitle": "YwY Team",
+            "workType": "Full-time",
+            "workDescription": [
+                "Phát triển & Debug cho Yubabe."
+            ],
+            "dateText": "12/2021 – 06/2024"
+        }
+    ]
+}

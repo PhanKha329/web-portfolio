@@ -1,0 +1,62 @@
+{
+    "intro": "Tôi yêu việc lập trình ra một cái gì đó và được công nhận bởi cộng đồng.\nVì thế tôi luôn không ngừng cố gắng để tạo ra những thứ mới mẻ, để phục vụ cho việc đó tôi đã sử dụng:",
+    "skills": [{
+     
+            "title": "Languages & Databases",
+            "items" : [
+     
+                {
+                    "icon": "images/skills/js.png",
+                    "title": "JavaScript"
+                },
+                {
+                    "icon": "images/skills/typescript.png",
+                    "title": "TypeScript"
+                },
+                {
+                    "icon": "images/skills/python.png",
+                    "title": "Python"
+                },
+                {
+                    "icon": "images/skills/kotlin.jpeg",
+                    "title": "Kotlin"
+                },
+                {
+                    "icon": "images/skills/mongo-db.png",
+                    "title": "Mongoose"
+                },
+                {
+                    "icon": "images/skills/mysql.png",
+                    "title": "MySQL"
+                },
+                {
+                    "icon": "images/skills/Redis.png",
+                    "title": "Redis"
+                }
+        ]},
+        {
+            "title" : "Tools & Platforms",
+            "items": [
+                {
+                    "icon": "images/skills/gitlab.png",
+                    "title": "GitLab"
+                },
+                {
+                    "icon": "images/skills/git.png",
+                    "title": "Git"
+                },
+                {
+                    "icon": "images/skills/docker.png",
+                    "title": "Docker"
+                },
+                {
+                    "icon": "images/skills/pm2.png",
+                    "title": "PM2"
+                },
+                {
+                    "icon": "images/skills/lavalink.png",
+                    "title": "Lavalink"
+                }
+            ]
+    }
+]}
